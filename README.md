@@ -8,4 +8,5 @@ Your personal AI in physical form. Everything your AI does, by voice, on your de
 - Business help with human approval before anything posts or sends
 - Mongolian and English
 
-Built by B. Hardware: Waveshare ESP32-S3 round AMOLED. Shell: matte cream pebble, black round face, glossy eyes, tiny smile
+Built by B. Hardware: Waveshare ESP32-S3 round AMOLED. Shell: matte cream pebble, black round face, glossy eyes, tiny smile.
+
